@@ -1,9 +1,5 @@
 [
   {
-    "date": "2026-11-02",
-    "regime": "Bullish Trending"
-  },
-  {
     "date": "2026-11-03",
     "regime": "Bullish Trending"
   },
@@ -77,6 +73,10 @@
   },
   {
     "date": "2026-11-27",
+    "regime": "Bullish Trending"
+  },
+  {
+    "date": "2026-11-30",
     "regime": "Bullish Trending"
   }
 ]

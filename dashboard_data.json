@@ -1,73 +1,73 @@
 {
   "meta": {
-    "generated_at": "2026-11-27T19:22:43.341998",
-    "generated_date": "2026-11-27",
-    "generated_time": "19:22 IST",
+    "generated_at": "2026-11-30T23:10:16.270754",
+    "generated_date": "2026-11-30",
+    "generated_time": "23:10 IST",
     "data_source": "Upstox API v2",
     "index_lookback_days": 365,
     "breadth_lookback_days": 50,
     "schema_version": "1.5",
-    "data_as_of": "2026-11-26",
-    "data_as_of_label": "Thu 26 Nov 2026 close",
+    "data_as_of": "2026-11-27",
+    "data_as_of_label": "Fri 27 Nov 2026 close",
     "is_intraday_partial": false,
     "is_stale": true,
     "data_freshness": "stale",
-    "data_status_text": "⚠ BEHIND — expected Fri 27 Nov, using previous session"
+    "data_status_text": "⚠ BEHIND — expected Mon 30 Nov, using previous session"
   },
   "market_pulse": {
     "nifty": {
-      "current_close": 25884.5,
-      "prev_close": 25819.25,
-      "change_pct": 0.25,
-      "ema_20": 24908.63,
-      "ema_50": 24187.69,
-      "ema_200": 24242.15,
-      "atr_14": 351.15,
+      "current_close": 25607.2,
+      "prev_close": 25884.5,
+      "change_pct": -1.07,
+      "ema_20": 24975.16,
+      "ema_50": 24243.35,
+      "ema_200": 24251.89,
+      "atr_14": 350.59,
       "high_52w": 26373.2,
       "low_52w": 22179.9,
-      "candle_count": 247,
+      "candle_count": 246,
       "label": "Nifty 50",
       "instrument_key": "NSE_INDEX|Nifty 50"
     },
     "bank_nifty": {
-      "current_close": 63040.9,
-      "prev_close": 63535.3,
-      "change_pct": -0.78,
-      "ema_20": 60845.71,
-      "ema_50": 58587.16,
-      "ema_200": 57453.56,
-      "atr_14": 1077.99,
+      "current_close": 64787.15,
+      "prev_close": 63040.9,
+      "change_pct": 2.77,
+      "ema_20": 61221.09,
+      "ema_50": 58830.27,
+      "ema_200": 57516.98,
+      "atr_14": 1125.72,
       "high_52w": 65193.4,
       "low_52w": 49954.85,
-      "candle_count": 248,
+      "candle_count": 247,
       "label": "Bank Nifty",
       "instrument_key": "NSE_INDEX|Nifty Bank"
     },
     "midcap": {
-      "current_close": 17886.9,
-      "prev_close": 17885.1,
-      "change_pct": 0.01,
-      "ema_20": 17570.98,
-      "ema_50": 17436.81,
-      "ema_200": 17237.9,
-      "atr_14": 238.81,
+      "current_close": 18249.95,
+      "prev_close": 17886.9,
+      "change_pct": 2.03,
+      "ema_20": 17635.64,
+      "ema_50": 17468.7,
+      "ema_200": 17242.81,
+      "atr_14": 247.68,
       "high_52w": 18500.95,
       "low_52w": 14804.55,
-      "candle_count": 248,
+      "candle_count": 247,
       "label": "Nifty Midcap 50",
       "instrument_key": "NSE_INDEX|Nifty Midcap 50"
     },
     "vix": {
-      "current_close": 16.55,
-      "prev_close": 16.84,
-      "change_pct": -1.72,
-      "ema_20": 16.41,
-      "ema_50": 15.34,
-      "ema_200": 14.81,
-      "atr_14": 1.82,
+      "current_close": 16.16,
+      "prev_close": 16.55,
+      "change_pct": -2.36,
+      "ema_20": 16.39,
+      "ema_50": 15.37,
+      "ema_200": 14.87,
+      "atr_14": 1.76,
       "high_52w": 28.91,
       "low_52w": 8.72,
-      "candle_count": 248,
+      "candle_count": 247,
       "label": "India VIX",
       "instrument_key": "NSE_INDEX|India VIX"
     }
@@ -78,17 +78,11 @@
       "M1",
       "M3"
     ],
-    "description": "Nifty above 20 & 50 EMA. VIX elevated (16.6). (sector proxy)",
+    "description": "Nifty above 20 & 50 EMA. VIX elevated (16.2). (sector proxy)",
     "colour": "green"
   },
   "regime_transition": {
     "history": [
-      {
-        "date": "2026-11-23",
-        "regime": "Bullish Trending",
-        "label": "BULL",
-        "colour": "bull"
-      },
       {
         "date": "2026-11-24",
         "regime": "Bullish Trending",
@@ -109,6 +103,12 @@
       },
       {
         "date": "2026-11-27",
+        "regime": "Bullish Trending",
+        "label": "BULL",
+        "colour": "bull"
+      },
+      {
+        "date": "2026-11-30",
         "regime": "Bullish Trending",
         "label": "BULL",
         "colour": "bull"
@@ -163,47 +163,47 @@
     "ready": [
       {
         "sector": "CONSUMER_DURABLES",
-        "distance_pct": 1.18
-      },
-      {
-        "sector": "AUTO",
-        "distance_pct": 1.65
+        "distance_pct": 0.92
       },
       {
         "sector": "OIL_GAS",
-        "distance_pct": 1.65
-      },
-      {
-        "sector": "IT",
-        "distance_pct": 2.43
-      },
-      {
-        "sector": "FIN_SERVICES",
-        "distance_pct": 2.94
-      },
-      {
-        "sector": "PHARMA",
-        "distance_pct": 2.96
+        "distance_pct": 1.93
       }
     ],
     "extended": [
       {
         "sector": "REALTY",
-        "distance_pct": 5.31
-      },
-      {
-        "sector": "FMCG",
-        "distance_pct": 3.64
+        "distance_pct": 7.34
       },
       {
         "sector": "BANK",
-        "distance_pct": 3.61
+        "distance_pct": 5.82
+      },
+      {
+        "sector": "PHARMA",
+        "distance_pct": 5.03
+      },
+      {
+        "sector": "FIN_SERVICES",
+        "distance_pct": 4.95
+      },
+      {
+        "sector": "IT",
+        "distance_pct": 4.12
+      },
+      {
+        "sector": "FMCG",
+        "distance_pct": 4.08
+      },
+      {
+        "sector": "AUTO",
+        "distance_pct": 3.25
       }
     ],
     "weak": [
       {
         "sector": "METAL",
-        "distance_pct": -2.43
+        "distance_pct": -1.36
       }
     ],
     "ready_threshold_pct": 3.0
@@ -218,16 +218,16 @@
   },
   "sector_regimes": {
     "BANK": {
-      "current_close": 63040.9,
-      "prev_close": 63535.3,
-      "change_pct": -0.78,
-      "ema_20": 60845.71,
-      "ema_50": 58587.16,
-      "ema_200": 57453.56,
-      "atr_14": 1077.99,
+      "current_close": 64787.15,
+      "prev_close": 63040.9,
+      "change_pct": 2.77,
+      "ema_20": 61221.09,
+      "ema_50": 58830.27,
+      "ema_200": 57516.98,
+      "atr_14": 1125.72,
       "high_52w": 65193.4,
       "low_52w": 49954.85,
-      "candle_count": 248,
+      "candle_count": 247,
       "label": "Nifty Bank",
       "instrument_key": "NSE_INDEX|Nifty Bank",
       "regime": "Bullish",
@@ -235,16 +235,16 @@
       "regime_colour": "side"
     },
     "IT": {
-      "current_close": 32758.1,
-      "prev_close": 33386.95,
-      "change_pct": -1.88,
-      "ema_20": 31981.83,
-      "ema_50": 31243.49,
-      "ema_200": 31527.06,
-      "atr_14": 784.74,
+      "current_close": 33443.75,
+      "prev_close": 32758.1,
+      "change_pct": 2.09,
+      "ema_20": 32121.06,
+      "ema_50": 31329.81,
+      "ema_200": 31530.27,
+      "atr_14": 792.63,
       "high_52w": 40301.4,
       "low_52w": 25699.1,
-      "candle_count": 248,
+      "candle_count": 247,
       "label": "Nifty IT",
       "instrument_key": "NSE_INDEX|Nifty IT",
       "regime": "Bullish",
@@ -252,16 +252,16 @@
       "regime_colour": "side"
     },
     "FIN_SERVICES": {
-      "current_close": 28337.15,
-      "prev_close": 28718.9,
-      "change_pct": -1.33,
-      "ema_20": 27528.5,
-      "ema_50": 26559.07,
-      "ema_200": 26362.0,
-      "atr_14": 486.26,
+      "current_close": 29041.55,
+      "prev_close": 28337.15,
+      "change_pct": 2.49,
+      "ema_20": 27672.6,
+      "ema_50": 26656.41,
+      "ema_200": 26386.06,
+      "atr_14": 501.84,
       "high_52w": 29168.8,
       "low_52w": 23373.95,
-      "candle_count": 248,
+      "candle_count": 247,
       "label": "Nifty Fin Services",
       "instrument_key": "NSE_INDEX|Nifty Fin Service",
       "regime": "Bullish",
@@ -269,16 +269,16 @@
       "regime_colour": "side"
     },
     "AUTO": {
-      "current_close": 28199.9,
-      "prev_close": 28623.45,
-      "change_pct": -1.48,
-      "ema_20": 27741.06,
-      "ema_50": 27192.8,
-      "ema_200": 26964.63,
-      "atr_14": 504.8,
+      "current_close": 28741.0,
+      "prev_close": 28199.9,
+      "change_pct": 1.92,
+      "ema_20": 27836.29,
+      "ema_50": 27253.5,
+      "ema_200": 26978.86,
+      "atr_14": 507.39,
       "high_52w": 29865.5,
       "low_52w": 23560.1,
-      "candle_count": 248,
+      "candle_count": 247,
       "label": "Nifty Auto",
       "instrument_key": "NSE_INDEX|Nifty Auto",
       "regime": "Bullish",
@@ -286,16 +286,16 @@
       "regime_colour": "side"
     },
     "FMCG": {
-      "current_close": 49212.45,
-      "prev_close": 49673.55,
-      "change_pct": -0.93,
-      "ema_20": 47482.5,
-      "ema_50": 46535.02,
-      "ema_200": 48485.79,
-      "atr_14": 768.31,
+      "current_close": 49632.1,
+      "prev_close": 49212.45,
+      "change_pct": 0.85,
+      "ema_20": 47687.22,
+      "ema_50": 46656.47,
+      "ema_200": 48490.76,
+      "atr_14": 767.11,
       "high_52w": 55695.35,
       "low_52w": 42006.0,
-      "candle_count": 248,
+      "candle_count": 247,
       "label": "Nifty FMCG",
       "instrument_key": "NSE_INDEX|Nifty FMCG",
       "regime": "Bullish",
@@ -303,33 +303,33 @@
       "regime_colour": "side"
     },
     "METAL": {
-      "current_close": 11878.0,
-      "prev_close": 11713.5,
-      "change_pct": 1.4,
-      "ema_20": 12173.67,
-      "ema_50": 12351.94,
-      "ema_200": 12269.23,
-      "atr_14": 261.23,
+      "current_close": 11990.35,
+      "prev_close": 11878.0,
+      "change_pct": 0.95,
+      "ema_20": 12156.21,
+      "ema_50": 12337.76,
+      "ema_200": 12274.11,
+      "atr_14": 253.09,
       "high_52w": 13931.35,
       "low_52w": 9968.4,
-      "candle_count": 248,
+      "candle_count": 247,
       "label": "Nifty Metal",
       "instrument_key": "NSE_INDEX|Nifty Metal",
-      "regime": "Correcting",
-      "position_size_rule": "Skip trade entirely",
-      "regime_colour": "correct"
+      "regime": "Sideways",
+      "position_size_rule": "50% of calculated size",
+      "regime_colour": "side"
     },
     "PHARMA": {
-      "current_close": 28973.55,
-      "prev_close": 29090.85,
-      "change_pct": -0.4,
-      "ema_20": 28139.71,
-      "ema_50": 27361.88,
-      "ema_200": 25189.87,
-      "atr_14": 418.58,
-      "high_52w": 29224.85,
+      "current_close": 29713.9,
+      "prev_close": 28973.55,
+      "change_pct": 2.56,
+      "ema_20": 28289.63,
+      "ema_50": 27454.12,
+      "ema_200": 25223.38,
+      "atr_14": 445.24,
+      "high_52w": 29713.9,
       "low_52w": 21149.9,
-      "candle_count": 248,
+      "candle_count": 247,
       "label": "Nifty Pharma",
       "instrument_key": "NSE_INDEX|Nifty Pharma",
       "regime": "Bullish",
@@ -337,16 +337,16 @@
       "regime_colour": "side"
     },
     "REALTY": {
-      "current_close": 958.95,
-      "prev_close": 972.85,
-      "change_pct": -1.43,
-      "ema_20": 910.64,
-      "ema_50": 880.51,
-      "ema_200": 841.85,
-      "atr_14": 22.99,
+      "current_close": 985.1,
+      "prev_close": 958.95,
+      "change_pct": 2.73,
+      "ema_20": 917.73,
+      "ema_50": 884.61,
+      "ema_200": 842.65,
+      "atr_14": 23.22,
       "high_52w": 985.45,
       "low_52w": 638.65,
-      "candle_count": 248,
+      "candle_count": 247,
       "label": "Nifty Realty",
       "instrument_key": "NSE_INDEX|Nifty Realty",
       "regime": "Bullish",
@@ -354,16 +354,16 @@
       "regime_colour": "side"
     },
     "OIL_GAS": {
-      "current_close": 11434.45,
-      "prev_close": 11457.4,
-      "change_pct": -0.2,
-      "ema_20": 11249.27,
-      "ema_50": 11052.6,
-      "ema_200": 11245.34,
-      "atr_14": 165.29,
+      "current_close": 11489.75,
+      "prev_close": 11434.45,
+      "change_pct": 0.48,
+      "ema_20": 11272.17,
+      "ema_50": 11069.74,
+      "ema_200": 11246.77,
+      "atr_14": 161.29,
       "high_52w": 12445.7,
       "low_52w": 10203.7,
-      "candle_count": 248,
+      "candle_count": 247,
       "label": "Nifty Oil & Gas",
       "instrument_key": "NSE_INDEX|NIFTY OIL AND GAS",
       "regime": "Bullish",
@@ -371,16 +371,16 @@
       "regime_colour": "side"
     },
     "CONSUMER_DURABLES": {
-      "current_close": 38248.2,
-      "prev_close": 38149.9,
-      "change_pct": 0.26,
-      "ema_20": 37800.97,
-      "ema_50": 37503.6,
-      "ema_200": 37067.6,
-      "atr_14": 723.45,
+      "current_close": 38185.9,
+      "prev_close": 38248.2,
+      "change_pct": -0.16,
+      "ema_20": 37837.63,
+      "ema_50": 37530.34,
+      "ema_200": 37068.58,
+      "atr_14": 696.75,
       "high_52w": 40964.55,
       "low_52w": 32587.95,
-      "candle_count": 248,
+      "candle_count": 247,
       "label": "Nifty Consumer Durables",
       "instrument_key": "NSE_INDEX|NIFTY CONSR DURBL",
       "regime": "Bullish",
